@@ -1,0 +1,29 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "InternetProvider",
+  "colors": {
+    "primary": "#0b4f8a"
+  },
+  "navigation": {
+    "pages": [
+      "index",
+      "how-to-compare-home-internet-plans-in-sweden",
+      "sweden-home-internet-cost-check",
+      "sweden-home-internet-plan-checklist"
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "InternetProvider",
+        "href": "https://internetprovider.se/"
+      }
+    ]
+  },
+  "footer": {
+    "socials": {
+      "website": "https://internetprovider.se/"
+    }
+  }
+}
